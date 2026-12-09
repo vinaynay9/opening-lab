@@ -1,0 +1,51 @@
+/* Mistakes tab (openings-ui) + home "your routes" */
+.mk{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px}
+.mk h3{margin:0 0 8px}
+.mk .y{color:#e3b341;font-weight:700}
+.mk .msg:not(.good):not(.bad){background:#152536;border:1px solid #2b5680}
+.mklist{display:grid;gap:8px;margin-top:10px}
+.mkcard{text-align:left;display:flex;flex-direction:column;gap:3px;background:var(--bg3);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:10px;padding:10px 12px;cursor:pointer;animation:rise .32s var(--ease) both}
+.mkcard.theirs{border-left-color:var(--acc)}
+.mkcard:hover{filter:brightness(1.12)}
+.mkcard .mkwho{font-size:12.5px;font-weight:700;color:var(--red);display:flex;gap:8px;align-items:center}
+.mkcard.theirs .mkwho{color:var(--acc)}
+.mkcard .mkmv{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#ffb3bd}
+.mkok{font-style:normal;margin-left:auto;color:var(--acc);font-weight:700}
+.mkcard.done{opacity:.86}
+.mkmore{margin:12px 0 0}
+.mkv .mkwho{font-size:13px;font-weight:700;margin-bottom:2px}
+.mkv .mkwho.mine{color:var(--red)}.mkv .mkwho.theirs{color:var(--acc)}
+.mkctx{font-family:ui-monospace,Menlo,monospace;font-size:13px;margin:0 0 10px;line-height:1.5}
+.mkreason{background:#3a1c22;border:1px solid #8a3040;border-radius:12px;padding:10px 12px;margin:0 0 10px;font-weight:600;font-size:15px;line-height:1.45}
+.mkreason span{display:block;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:#ff9aa6;font-weight:800;margin-bottom:2px}
+.mkml span.bad{color:#ff9aa6;font-weight:700}
+.mkml span.bad.cur{background:var(--red);color:#fff}
+.mkfull{margin-top:6px;color:#c9d2dd}
+.mkfull p{margin:6px 0}
+.mkkid{background:#2b2541;border:1px solid #4d3f7a;border-radius:12px;padding:10px 12px;margin-top:10px;font-size:15px}
+.mkkid span{display:block;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:#c6b5ff;font-weight:800;margin-bottom:2px}
+#mkwhy .whynot{margin-top:6px}
+/* home: personal route stats */
+.mystats span{color:#c9d2dd}
+.myroutes{margin:0 0 16px}
+.myroutes h2{font-size:18px;margin:0 0 8px}
+.mrlist{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.mrchip{flex:0 0 auto;display:flex;flex-direction:column;background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:8px 12px;color:var(--tx);min-width:150px}
+.mrchip span{font-size:12.5px;color:var(--mut)}
+.mrchip:hover{background:var(--bg3)}
+.cmeta.mine{color:var(--acc);font-weight:600}
+@media (max-width:700px){.mk{padding:12px}.mkreason{font-size:14.5px}}
+@media (prefers-reduced-motion:reduce){.mkcard{animation:none}}
+/* opening view: sub-tabs under the 4 main tabs */
+.subbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:-4px 0 12px}
+.subtabs a{display:inline-block;padding:7px 12px;border-radius:8px;color:var(--mut);font-weight:600;font-size:14px}
+.subtabs a.on{background:var(--bg3);color:var(--tx);box-shadow:inset 0 0 0 1px var(--line)}
+.tabhint{color:var(--mut);font-size:14px}
+/* home: lighter hero, simple filters */
+.hero2 .steps div{padding:8px 12px}
+.hero2 .steps b{display:inline;margin-right:6px}
+.filters2 #fq{flex:1 1 220px;min-width:180px}
+.fsel{display:inline-flex;align-items:center;gap:6px;color:var(--mut);font-size:13.5px;font-weight:600}
+.fsel select{background:var(--bg2);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:7px 8px;font:inherit;font-size:13.5px}
+@media (max-width:700px){.tabhint{font-size:13px;flex-basis:100%}.filters2 .seg{width:100%}.filters2 .seg button{flex:1}}
+@media (max-width:480px){.op .tabs{gap:0}.op .tabs a{flex:1;text-align:center;padding:9px 4px;font-size:13px}}

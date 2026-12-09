@@ -1,0 +1,49 @@
+/* auth agent: header chip + #account */
+.authchip{display:inline-flex;align-items:center;gap:6px;position:relative;border-radius:999px;font-weight:700;font-size:13px;white-space:nowrap}
+.authchip.out{color:var(--accink)!important;background:var(--acc)!important;padding:6px 12px!important}
+.authchip.in{padding:2px!important;background:transparent!important}
+.authchip img,.authchip .ini{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--bg3);border:1px solid var(--line);color:var(--tx);object-fit:cover}
+.sdot{width:9px;height:9px;border-radius:50%;background:var(--mut);display:inline-block;flex:none}
+.authchip .sdot{position:absolute;right:0;bottom:1px;border:2px solid var(--bg2)}
+.sdot.ok{background:var(--acc)}.sdot.busy{background:var(--gold);animation:apulse 1s infinite}.sdot.bad{background:var(--red)}.sdot.off{background:var(--mut)}
+@keyframes apulse{50%{opacity:.35}}
+.authv{max-width:760px}
+.acard{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:24px;animation:aup .35s var(--ease)}
+@keyframes aup{from{opacity:0;transform:translateY(8px)}}
+.acard h1{margin:0 0 6px;font-family:Outfit,Inter,sans-serif;font-size:28px;line-height:1.15}
+.acard h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:24px 0 8px}
+.acard .lead{color:#c9d2dd;font-size:16px;margin:4px 0 14px}
+.aben{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:8px}
+.aben li{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:#c9d2dd}
+.aben b{color:var(--tx)}
+.gbtn{background:#fff!important;color:#1f1f1f!important;border:1px solid #dadce0!important;gap:10px;box-shadow:0 2px 0 #0004}
+.gbtn:hover{filter:brightness(.97)}
+.small{font-size:13px}
+.aerr{background:#3a1820;border:1px solid #8a3040;border-radius:10px;padding:8px 12px;color:#ffc2cb}
+.apers{margin-top:20px;padding:14px;border:1px dashed var(--line);border-radius:14px}
+.apers p{margin:4px 0 10px}
+.aq{margin:18px 0}
+.aq h3{margin:0 0 4px;font-size:17px}
+.aq p{margin:0 0 8px;font-size:13.5px}
+.aopts{display:flex;flex-wrap:wrap;gap:8px}
+.aopt{background:var(--bg);border:2px solid var(--line);color:var(--tx);border-radius:12px;padding:10px 14px;font-weight:600;cursor:pointer;transition:transform .12s var(--ease),border-color .12s,background .12s}
+.aopt:hover{transform:translateY(-1px);border-color:#3b4655}
+.aopt.on{border-color:var(--acc);background:#12332e;color:#d9fff5}
+.aopt:active{transform:scale(.97)}
+.akidnote{background:#2b2512;border:1px solid #6e5a2a;border-radius:12px;padding:10px 12px;color:#ffe3a3;margin:8px 0}
+.ahead{display:flex;align-items:center;gap:14px}
+.aav{width:56px;height:56px;border-radius:50%;object-fit:cover;background:var(--bg3);display:grid;place-items:center;font-size:24px;font-weight:800;border:1px solid var(--line)}
+.async{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:#c9d2dd}
+.async .btn{margin-left:auto;padding:6px 12px;font-size:13px}
+.aprof{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.aprof div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.aprof span{display:block;color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.btn.danger{border-color:#8a3040;color:#ffb3bf}.btn.danger:not(.ghost){background:#5a1e2a;color:#fff}.btn.danger.ghost{background:transparent!important;color:#ffb3bf!important}
+.adel{color:#ffb3bf;font-weight:600;flex-basis:100%}
+.btn:disabled{opacity:.45;cursor:not-allowed;filter:none}
+@media (max-width:640px){.acard{padding:18px}.acard h1{font-size:23px}.async .btn{margin-left:0}}
+/* Phones: the nav scrolls sideways, so pin the signed-in avatar (with its sync dot) to the nav's right edge. */
+@media (max-width:900px){
+  .top .tchips a.authchip.in{flex:0 0 auto}
+  .top .tchips a.authchip.out{flex:0 0 auto;padding:5px 10px!important;font-size:12.5px}
+}
