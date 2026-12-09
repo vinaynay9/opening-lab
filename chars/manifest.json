@@ -1,0 +1,11 @@
+[
+ {"id":"zuri","name":"Zuri","kind":"kid","blurb":"Loves knights and clever jumps."},
+ {"id":"kai","name":"Kai","kind":"kid","blurb":"Pawn power! Never gives up."},
+ {"id":"rosa","name":"Professor Rosa","kind":"grownup","blurb":"Kind teacher with a pencil in her bun."},
+ {"id":"ollie","name":"Ollie","kind":"animal","blurb":"A playful otter who loves castling."},
+ {"id":"moss","name":"Moss","kind":"animal","blurb":"A calm capybara. Protect the king!"},
+ {"id":"dash","name":"Dash","kind":"animal","blurb":"A speedy cheetah cub. Fast thinking!"},
+ {"id":"peel","name":"Sir Peel","kind":"plant","blurb":"A silly banana with a hero cape."},
+ {"id":"spike","name":"Spike","kind":"plant","blurb":"A tiny cactus with a big rook."},
+ {"id":"sunny","name":"Sunny","kind":"plant","blurb":"A sunflower who always looks on the bright side."}
+]
